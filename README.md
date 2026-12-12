@@ -30,3 +30,5 @@ Arahkan document root ke folder `public/`. Set `APP_ENV=production`, `APP_DEBUG=
 Update 1: setup proyek
 
 Update 2: fitur service
+
+Update 3: validasi data
