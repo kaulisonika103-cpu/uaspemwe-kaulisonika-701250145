@@ -28,3 +28,5 @@ Login admin: `admin@maisonlave.test` / `password` (ubah di `.env` lewat ADMIN_EM
 Arahkan document root ke folder `public/`. Set `APP_ENV=production`, `APP_DEBUG=false`, lalu `php artisan config:cache`.
 
 Update 1: setup proyek
+
+Update 2: fitur service
